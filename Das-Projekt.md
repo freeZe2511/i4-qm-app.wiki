@@ -33,7 +33,7 @@ Aufträge anzuschauen und einen Auftrag zu mischen. Letzteres beinhaltet das Abw
 der Inhaltstoffe, das Eingeben der abgewogenen Mengen sowie das Starten der Maschine
 mit der Mischung. Zudem kann der Nutzer nach dem Mischen der Mischung auch eine
 Bewertung zum finalen Produkt abgeben.
-***
+
 [[/images/diagrams/UC2.png|Use Case 2]]
 
 Das Use Case Diagramm, zu sehen in Abbildung 3, beschreibt das Erstellen eines Rezepts.
