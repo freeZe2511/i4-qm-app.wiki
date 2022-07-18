@@ -1,5 +1,5 @@
-### Welcome to the i4-qm-app wiki!
+### Willkommen im I4-QM-App Wiki!
 
-This wiki (and the whole project) is in German because it is a uni project and the wiki is partly an excerpt from the small paper (40 pages) for the course.
+Dieses Wiki besteht aus Auszügen der Ausarbeitung (40 Seiten), welche neben dem Projekt und einer Präsentation Teil der Prüfung im Modul war.
 
-Example [MQTT Testing Client](http://www.hivemq.com/demos/websocket-client/) from HiveMQ.
+Beispiel [MQTT Testing Client](http://www.hivemq.com/demos/websocket-client/) from HiveMQ.
